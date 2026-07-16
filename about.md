@@ -3,16 +3,15 @@ title: About
 permalink: /about/
 layout: page
 wide: true
-description: Tools & engine software engineer working in game development — Unreal Engine, Xbox, and full-stack .NET.
+description: Generalist software engineer working in game development — my body is 70% C++
 ---
 
 <div class="prose" style="max-width:680px">
   <p>{{ site.author.bio }}</p>
   <p>
-    Outside of my day job I tinker across the stack — systems and graphics
+    Outside of my day job I like to tinker with systems and graphics
     programming in C++, reverse-engineering experiments, the odd game, and
-    libraries that scratch a specific itch. I care about clean abstractions,
-    reliability, and owning code from the first commit to production.
+    libraries that scratch a specific itch.
   </p>
 </div>
 

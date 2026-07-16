@@ -1,8 +1,7 @@
 # ======================= Site settings =======================
 title: Terry Ellison
 description: >-
-  Portfolio and technical blog of Terry Ellison — a tools & engine software
-  engineer working in game development.
+  Portfolio and technical blog of Terry Ellison — a generalist C++ software engineer
 lang: en-US
 timezone: America/New_York
 repo: https://github.com/terellison/terellison.github.io
@@ -15,16 +14,11 @@ mode: light
 author:
   name: Terry Ellison
   bio: >-
-    Hello! I'm a software engineer originally from St. Petersburg, Florida.
-    I'm currently a Tools Software Engineer at Electronic Arts, building
-    developer tools and workflows for game teams. My background spans Unreal
-    Engine and Frostbite tooling, Xbox platform development, and full-stack
-    work across the .NET ecosystem. I'm passionate about learning and taking
-    full ownership of the code I ship.
+    I'm a software engineer who never learned to specialize. I'm at Electronic
+    Arts writing C++, developer tools, and owning systems end-to-end for an unannounced game.
+    I love to take things apart, see how they work, and take ownership of them. If you have a weird question about some complex system, I'm your guy :)
   bio-short: >-
-    Tools & engine software engineer building developer workflows for game
-    teams, with a background spanning Unreal Engine, Xbox platforms, and
-    full-stack .NET.
+    Generalist software engineer at EA writing code, and occasionally even <i>good</i> code.
   username: terellison
   github: terellison
   email: ellisonterry4@gmail.com
